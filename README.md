@@ -4,7 +4,6 @@ DailyWins is an Android application designed to help users build and maintain po
 🌟 Project Overview
 
 The core idea behind DailyWins is to provide a simple, intuitive, and motivating platform for habit formation. Users can define habits they want to cultivate, mark their daily completions, and visually track their consistency. The upcoming achievements system will further gamify the experience, encouraging users to stay committed to their goals.
-👥 Team Members
 
 🎓 University Project
 
